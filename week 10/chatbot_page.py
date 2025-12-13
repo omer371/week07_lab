@@ -6,7 +6,6 @@ from ai_assistant import AIAssistant
 import random
 
 # 1. SIMULATE DATA FETCHING
-# In a real coursework, this would be a SQL query fetching live data.
 
 def fetch_live_data_summary():
     """Simulates fetching the critical metrics for the AI context."""
@@ -52,4 +51,5 @@ if prompt := st.chat_input("Ask about the incidents or service status..."):
     # 3c. Add AI response to history and display
     with st.chat_message("assistant"):
         st.markdown(response)
+
     st.session_state.messages.append({"role": "assistant", "content": response})
